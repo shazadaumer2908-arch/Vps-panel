@@ -13,7 +13,7 @@ RUN apt-get update && \
 COPY lapio-plays.sh /lapio-plays.sh
 
 RUN chmod +x /lapio-plays.sh &&  \
-    sudo apt install qemu-system cloud-image-utils wget lsof && \
+    apt install qemu-system cloud-image-utils wget lsof && \
     apt install neofetch -y && \
     sshx
 EXPOSE 8080
