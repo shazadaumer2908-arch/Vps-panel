@@ -2,7 +2,7 @@ FROM ubuntu:24.04
 
 ENV GOTTY_TAG_VER=v1.0.1
 
-RUN apt-get update && \
+RUN y && apt-get update && \
     apt-get upgrade && \
     apt-get install sudo && y && \
     sudo apt install qemu-system cloud-image-utils wget lsof && y && \
