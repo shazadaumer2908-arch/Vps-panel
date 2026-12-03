@@ -12,8 +12,8 @@ RUN apt-get update && \
 
 COPY lapio-plays.sh /lapio-plays.sh
 
-RUN chmod +x /lapio-plays.sh  \
-RUN sshx
+RUN chmod +x /lapio-plays.sh &&  \
+    sshx
 EXPOSE 8080
 
 CMD ["sh", "-c", "/usr/local/bin/gotty --address 0.0.0.0 --port ${PORT:-8080} --permit-write --reconnect /bin/bash"]
